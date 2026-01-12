@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - H.L. Patel College</title>
+    <link rel="stylesheet" href="../assets/css/core.css">
+    <link rel="stylesheet" href="../assets/css/layout.css">
+    <link rel="stylesheet" href="../assets/css/components.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <style>
+        .event-large-card {
+            display: flex;
+            background: white;
+            border: 1px solid var(--color-border);
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+
+        .event-date-box {
+            background: var(--color-primary);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            min-width: 100px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .event-details {
+            padding: 20px;
+            flex: 1;
+        }
+
+        .date-num {
+            font-size: 2rem;
+            font-weight: bold;
+        }
+
+        .date-month {
+            font-size: 1rem;
+            text-transform: uppercase;
+        }
+
+        @media(max-width: 600px) {
+            .event-date-box {
+                width: 100%;
+                flex-direction: row;
+                gap: 10px;
+                align-items: center;
+                min-height: auto;
+                padding: 10px;
+            }
+
+            .date-num {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    
+    <div class="top-bar">
+        <div class="container">
+            <span><i class="fa fa-phone"></i> +91 123 456 7890</span>
+            <span><i class="fa fa-envelope"></i> info@hlpatelcollege.co.in</span>
+            <span>NAAC Accredited 'A' Grade</span>
+        </div>
+    </div>
+    <header class="main-header">
+        <div class="container header-content">
+            <div class="logo-area">
+                <a href="../index.html" style="display: flex; align-items: center; gap: 15px; text-decoration: none;">
+                    <div class="logo-img">LOGO</div>
+                    <div class="college-name">
+                        <h1>H.L. Patel College</h1>
+                        <div class="college-affil">Affiliated to Gujarat University</div>
+                    </div>
+                </a>
+            </div>
+            <button class="mobile-toggle"></button>
+            <nav class="main-nav">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="../index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">About Us</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="about.html">History & Vision</a></li>
+                            <li><a href="about.html#principal">Principal's Message</a></li>
+                            <li><a href="about.html#management">Management</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Academics</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="courses.html">Courses Offered</a></li>
+                            <li><a href="departments.html">Departments</a></li>
+                            <li><a href="faculty.html">Faculty</a></li>
+                            <li><a href="results.html">Results</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#" class="nav-link">Admissions</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="admissions.html">Admission Procedure</a></li>
+                            <li><a href="admissions.html#fees">Fee Structure</a></li>
+                            <li><a href="admissions.html#scholarship">Scholarships</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="events.html" class="nav-link">Events</a></li>
+                    <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="section">
+        <div class="container">
+            <h1 class="section-title">Events & Activities</h1>
+
+            <h2>Upcoming Events</h2>
+            <div class="event-large-card">
+                <div class="event-date-box">
+                    <span class="date-num">25</span>
+                    <span class="date-month">JAN</span>
+                </div>
+                <div class="event-details">
+                    <h3>Republic Day Celebration Prep</h3>
+                    <p class="mt-1">Rehearsals for the parade and cultural program will begin at 8:00 AM on the college
+                        ground.</p>
+                </div>
+            </div>
+
+            <div class="event-large-card">
+                <div class="event-date-box">
+                    <span class="date-num">10</span>
+                    <span class="date-month">FEB</span>
+                </div>
+                <div class="event-details">
+                    <h3>Annual Sports Meet</h3>
+                    <p class="mt-1">Inter-class sports competitions including Cricket, Volleyball, and Athletics.
+                        Register with the gymkhana.</p>
+                </div>
+            </div>
+
+            <h2 class="mt-2">Past Events</h2>
+            <ul style="list-style: disc; padding-left: 20px; color: var(--color-text-light);">
+                <li class="mb-1"><strong>Jan 12, 2026:</strong> Youth Day Seminar on Swami Vivekananda.</li>
+                <li class="mb-1"><strong>Dec 25, 2025:</strong> Christmas Celebration and Charity Drive.</li>
+                <li class="mb-1"><strong>Oct 02, 2025:</strong> Gandhi Jayanti Cleanliness Drive.</li>
+            </ul>
+
+        </div>
+    </section>
+
+    
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <p>H.L. Patel Arts & Commerce College</p>
+                    <p>Address Line 1, City - 380001</p>
+                    <p>Gujarat, India</p>
+                    <p class="mt-1"><strong>Phone:</strong> +91 123 456 7890</p>
+                    <p><strong>Email:</strong> info@hlpatelcollege.co.in</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="admissions.html">Admissions</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Academics</h3>
+                    <ul class="footer-links">
+                        <li><a href="courses.html">Courses</a></li>
+                        <li><a href="departments.html">Departments</a></li>
+                        <li><a href="results.html">Caste Scrutiny</a></li>
+                        <li><a href="#">Examinations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <p>Follow us on social media for the latest updates.</p>
+                    <div style="margin-top: 10px; display: flex; gap: 10px;">
+                        <a href="#" class="btn btn-accent" style="padding: 5px 10px; font-size: 0.8rem;">FB</a>
+                        <a href="#" class="btn btn-accent" style="padding: 5px 10px; font-size: 0.8rem;">TW</a>
+                        <a href="#" class="btn btn-accent" style="padding: 5px 10px; font-size: 0.8rem;">IG</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 H.L. Patel College. All Rights Reserved. | <a href="#">Privacy Policy</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/jquery.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script>
+        $(document).ready(function () {
+            // Header loaded
+                $(this).find('a').each(function () {
+                    var href = $(this).attr('href');
+                    if (href && href !== '#' && !href.startsWith('http')) {
+                        if (href === 'index.html') $(this).attr('href', '../index.html');
+                        else if (href.startsWith('pages/')) $(this).attr('href', href.replace('pages/', ''));
+                    }
+                });
+            });
+            // Footer loaded
+                $(this).find('a').each(function () {
+                    var href = $(this).attr('href');
+                    if (href && href !== '#' && !href.startsWith('http')) {
+                        if (href === 'index.html') $(this).attr('href', '../index.html');
+                        else if (href.startsWith('pages/')) $(this).attr('href', href.replace('pages/', ''));
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>

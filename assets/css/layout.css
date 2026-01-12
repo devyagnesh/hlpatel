@@ -1,0 +1,292 @@
+/* layout.css */
+/* STYLE VARIATION: SOLID DARK NAVY HEADER */
+
+/* Header */
+.main-header {
+    background-color: var(--color-primary);
+    /* Dark Navy */
+    color: var(--color-white);
+    box-shadow: var(--shadow-md);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    transition: all 0.4s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.main-header.sticky {
+    background-color: rgba(10, 38, 71, 0.98);
+    /* Slightly transparent navy on scroll */
+    box-shadow: var(--shadow-lg);
+    padding: 0;
+}
+
+/* Top Bar - Made darker or integrated */
+.top-bar {
+    background-color: #051a33;
+    /* Darker shade */
+    color: rgba(255, 255, 255, 0.7);
+    padding: 8px 0;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.top-bar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    transition: padding 0.3s ease;
+}
+
+.main-header.sticky .header-content {
+    padding: 12px 0;
+}
+
+/* Logo Area */
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+}
+
+.logo-img {
+    height: 50px;
+    width: 50px;
+    background: var(--color-white);
+    border-radius: 8px;
+    color: var(--color-primary);
+    /* Inverted colors for logo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-family: var(--font-primary);
+    font-size: 0.9rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.logo-area:hover .logo-img {
+    transform: rotate(10deg);
+}
+
+.college-name h1 {
+    font-size: 1.4rem;
+    margin-bottom: 2px;
+    color: var(--color-white);
+    /* White text now */
+    letter-spacing: -0.02em;
+    line-height: 1;
+}
+
+.college-affil {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+/* Navigation */
+.main-nav {
+    background-color: transparent;
+    border: none;
+}
+
+.nav-list {
+    display: flex;
+    gap: 8px;
+}
+
+.nav-item {
+    position: relative;
+}
+
+.nav-link {
+    display: block;
+    padding: 10px 20px;
+    color: rgba(255, 255, 255, 0.85);
+    /* Light text */
+    font-weight: 500;
+    font-size: 0.9rem;
+    border-radius: 50px;
+    /* Pill shape hover */
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-item.active .nav-link {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+}
+
+/* Dropdown */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: var(--color-primary);
+    /* Dark dropdowns */
+    min-width: 240px;
+    box-shadow: var(--shadow-xl);
+    z-index: 100;
+    border-radius: 8px;
+    padding: 8px;
+    margin-top: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    animation: slideUp 0.3s ease-out;
+}
+
+/* Invisible Bridge */
+.dropdown-menu::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: transparent;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.dropdown-menu::before {
+    /* Little triangle */
+    content: '';
+    position: absolute;
+    top: -6px;
+    left: 24px;
+    width: 12px;
+    height: 12px;
+    background: var(--color-primary);
+    transform: rotate(45deg);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dropdown-menu li {
+    border-bottom: none;
+}
+
+.dropdown-menu a {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 12px 16px;
+    display: block;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.dropdown-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+    padding-left: 20px;
+}
+
+.nav-item:hover .dropdown-menu {
+    display: block;
+}
+
+/* Mobile Toggle */
+.mobile-toggle {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: var(--color-white);
+    padding: 0;
+}
+
+/* Footer - Keeping the nice dark footer from Design 4.0 */
+.main-footer {
+    background: #051a33;
+    color: #e2e8f0;
+    padding-top: var(--spacing-xl);
+    position: relative;
+    border-top: none;
+}
+
+.main-footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, var(--color-secondary), var(--color-accent));
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 80px;
+}
+
+.footer-col h3 {
+    color: var(--color-white);
+    font-family: var(--font-primary);
+    font-weight: 700;
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 24px;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    opacity: 0.9;
+}
+
+.footer-links li {
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    color: #94a3b8;
+    transition: all 0.3s ease;
+    font-size: 0.95rem;
+    display: inline-block;
+}
+
+.footer-links a:hover {
+    color: var(--color-white);
+    transform: translateX(6px);
+}
+
+.footer-bottom {
+    background-color: rgba(0, 0, 0, 0.4);
+    padding: 32px 0;
+    text-align: center;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    color: #64748b;
+}
+
+.footer-bottom a {
+    color: #94a3b8;
+}
+
+.footer-bottom a:hover {
+    color: white;
+}
